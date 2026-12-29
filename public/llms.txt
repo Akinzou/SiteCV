@@ -66,7 +66,8 @@ implementation, and behaviour is verified through tests and explicit system cons
 
 Background:
 - Primary contributor to a large multi-tenant TypeScript platform (2026): Temporal.io
-  orchestration, PostgreSQL row-level security with isolation tests enforced in CI,
+  orchestration, tenant isolation (queries scoped in code, PostgreSQL row-level security as a
+  second layer) with isolation tests enforced in CI,
   multi-stage GitHub Actions delivery, multi-provider LLM integration layer
 - Designed and deployed a backend serving 450+ concurrent users for the Medical University of Silesia
 - Supplier-integration, RFQ and content automation for a B2B e-commerce business (2026, under NDA):
@@ -97,7 +98,8 @@ the one-page CV at https://yelon.dev/Wiktor_Jelen_CV.pdf):
   OpenAI and Claude APIs; Google Workspace integrated through Google OAuth.
 - 03.2026-08.2026  Lead Backend Developer, KonikSystems (KONIK), remote.
   Led the architecture and a team of two developers on a multi-tenant automation platform: TypeScript/NestJS backend, Temporal.io orchestration,
-  React dashboard, PostgreSQL row-level security with isolation-leak tests in CI,
+  React dashboard, tenant isolation (queries scoped in code, PostgreSQL row-level security as a second layer)
+  with isolation-leak tests in CI,
   multi-stage GitHub Actions CI/CD, integrations (Stripe, Google Ads/Analytics, Meta API,
   n8n workflows, video pipeline), and the LLM / generative-AI integration layer (Claude, OpenAI, Gemini APIs) with an evaluation harness.
 - 09.2025-02.2026  Backend Engineer, Randlab Software (Anatomy Project), remote.
