@@ -46,13 +46,13 @@ export const cv = {
 const bullets: Record<string, string[]> = {
   '09.2026 - 11.2026': [
     'Extended a supplier-catalogue integration platform from 59 to 109 supplier integrations (73,000+ products): B2B panel scraping with Playwright, APIs, and LLM extraction of emailed offers (PDF, XLSX) behind human approval. Versioned publishing with SHA-256 checks and a guard against a >20% catalogue drop; 830 tests.',
-    'Built from scratch in 8 days an RFQ automation service: LLM extraction to a strict JSON schema, supplier matching across 4 data sources, replies parsed from email text, XLSX or photos (OCR). Clean Architecture, TDD, 445 tests incl. 13 prompt-injection scenarios; OWASP ASVS L2 — 23 of 23 scenarios passed.',
+    'Built from scratch in 8 days an RFQ automation service: LLM extraction to a strict JSON schema, supplier matching across 4 data sources, replies parsed from email text, XLSX or photos (OCR). Clean Architecture, TDD, 445 tests plus 13 prompt-injection scenarios on the live model; OWASP ASVS L2 — 23 of 23 scenarios passed.',
     'Built from scratch in 5 days a marketing-content generator in production (TypeScript, Fastify, React, PostgreSQL), integrated with Shoper: template-composed images and video, Omnibus sale badges, LLM copy in 15 languages; ~390 tests.',
     'Took over a legacy PIM / dropshipping system (PHP / Laravel, Angular, MySQL, Redis, Docker): closed a critical vulnerability (unauthenticated endpoint issuing an admin token) and an API key leaking through error messages, fixed margin calculation, built 12 supplier integrations from zero (~1.34M offers) and set up CD with automatic rollback.',
   ],
   '03.2026 - 08.2026': [
     'Led a team of two developers and the architecture of a multi-tenant automation platform: TypeScript/NestJS, Temporal.io, React.',
-    'Designed tenant isolation with PostgreSQL row-level security, with isolation-leak tests enforced in CI; multi-stage GitHub Actions pipeline.',
+    'Designed tenant isolation: queries scoped to the tenant in code, PostgreSQL row-level security as a second layer, isolation-leak tests enforced in CI; multi-stage GitHub Actions pipeline.',
     'Built the integration layer (Stripe, Google Ads/Analytics, Meta API, n8n) and a multi-provider LLM layer (Claude, OpenAI, Gemini, MCP) with an evaluation harness.',
   ],
   '09.2025 - 02.2026': [
